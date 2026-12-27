@@ -4,13 +4,6 @@
 
 Mathematics teacher in Rio Grande do Norte, Brazil. B.Sc. in Mathematics (UFRN), M.Sc. in Petroleum Science and Engineering (UFRN), with research on **reinforcement learning**, B.Sc. in Science and Technology, and currently studying Mechatronics Engineering (UFRN).
 
-### 🎯 Current focus
-
-- 📐 High-level mathematics for federal professor exams
-- 🤖 Artificial intelligence applied to education and energy
-- 🐍 Python, building projects and a portfolio
-- 🌎 English, improving steadily
-
 ### 🔬 Interests
 
 Machine Learning · Reinforcement Learning · Deep Learning · Computer Vision · Robotics · Mathematics Education · STEAM
