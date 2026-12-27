@@ -6,7 +6,7 @@ Mathematics teacher in Rio Grande do Norte, Brazil. B.Sc. in Mathematics (UFRN),
 
 ### 🔬 Interests
 
-Machine Learning · Reinforcement Learning · Deep Learning · Computer Vision · Robotics · Mathematics Education · STEAM
+Machine Learning · Reinforcement Learning · Deep Learning · Computer Vision · Robotics
 
 ### 🛠️ Learning and using
 
